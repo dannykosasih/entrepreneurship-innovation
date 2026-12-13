@@ -45,3 +45,8 @@ html{scroll-behavior:smooth}body{background:#050511}.neon-app{background:linear-
 .ai-note{padding:0 12px 9px;color:#9f9bc4;font-size:10.5px}
 @media(max-width:650px){.ai-fab span{display:none}.ai-fab{padding:0 14px;right:14px;bottom:14px}.ai-panel{right:8px;bottom:8px;height:calc(100vh - 16px)}}
 @media print{.ai-fab,.ai-panel{display:none!important}}
+/* External link in the sidebar nav (BMC Simulator on businessmodel.dharmaai.online) */
+.neon-sidebar nav a.neon-sidebar-link{display:flex;align-items:center;gap:11px;width:100%;padding:12px 9px;min-height:44px;color:#ffde59;background:transparent;border:1px dashed #6f65b2;font-size:12px;line-height:1.6;text-decoration:none}
+.neon-sidebar nav a.neon-sidebar-link svg{flex-shrink:0;color:#ffde59}
+.neon-sidebar nav a.neon-sidebar-link:hover{background:#1b1a48}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

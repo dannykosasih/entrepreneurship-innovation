@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, BookOpen, Briefcase, Rocket, LayoutGrid, Layers, Sparkles, Award } from 'lucide-react';
+import { ArrowRight, BookOpen, Briefcase, Rocket, LayoutGrid, Layers, Sparkles, Award, ExternalLink } from 'lucide-react';
 import { getCourses } from '../data/coursesData';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -192,6 +192,9 @@ export function Dashboard({ completedModules = [], completedCases = [], simulato
       </div>
     </section>
     <section className="neon-resources">
+      <a className="neon-button" href="https://businessmodel.dharmaai.online" target="_blank" rel="noopener noreferrer">
+        {isEn ? 'BMC Simulator (new tab)' : 'Simulator BMC (tab baru)'}<ExternalLink size={17} aria-hidden="true"/>
+      </a>
       <button className="neon-button" onClick={()=>setActiveTab('knowledge-hub')}>
         {isEn ? 'Knowledge wiki' : 'Wiki pengetahuan'}<BookOpen size={17} aria-hidden="true"/>
       </button>
